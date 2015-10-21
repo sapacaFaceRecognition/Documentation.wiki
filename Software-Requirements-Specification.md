@@ -1,3 +1,9 @@
+**SAPACA** <br>
+**Software Requirements Specification** <br>
+**Version 0.2**
+
+**TABLE OF CONTENT**
+
 # 1. Introduction
 Dieses Dokument beschreibt die SRS für die Anwendung “SAPACA - FaceRecognition”.
 Im folgenden Kapitel wird beschrieben und erklärt, was dieses SRS Dokument beinhaltet. Ebenso wird auf die Absicht (1.1. Purpose), Definitionen/Akronyme (1.3. Definitions, Acronyms, and Abbreviations) und Referenzen (1.4. References) eingegangen.
@@ -18,6 +24,8 @@ Es wird ebenfalls auf Hardwareabhängigkeiten, Softwareabhängigkeiten und ander
 + **UC** - Use Case
 
 ###1.4.2 Definitions
++ **Face Detection** - 
++ **Face Recognition** - 
 + **Facial Database** - (zu deutsch: "Gesichtsdatenbank") Eine Datenbank, in der erkannte Gesichter mit zusätzlichen Informationen (Name, Nationalität, Alter) gespeichert werden. Die Facial Database wird verwendet, um erkannte Gesichter einer Person zuordnen zu können.
 + **OpenCV** - OpenCV ist eine freie Programmierbibliothek, die Algorithmen zur Bildverarbeitung und Computer Vision (zu deutsch: "maschinelles Sehen") enthält.
 
@@ -32,15 +40,17 @@ Unsere Vision ist es, eine Anwendung zu erstellen, mit der es möglich ist, Gesi
 
 ## 2.2 Use Case Model Survey
 
-The following picture shows our Overall Use Case Diagramm.
+Die folgende Abbildung zeigt das Use Case Diagramm. 
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Schaubilder/UCD.jpg)
 
 ## 2.3 Product Functions
+Die Hauptfunktionen der Anwendung sind die Face Detection und Face Recognition. Ein Benutzer kann ein Bild hochladen, auf dem die Face Detection angewandt wird. Hierbei sollen menschliche Gesichter auf dem Bild erkannt und gekennzeichnet werden. Die erkannten Gesichter werden dem Benutzer als Bilder angezeigt und es ist möglich zusätzliche Informationen zu den einzelnen Gesichtern anzugeben (Name, Alter, Nationalität), mit denen die Bilder auf der Datenbank gespeichert werden. 
 
 ## 2.4 User Characteristics
 Die Anwendung bezieht sich auf keine konkrete Zielgruppe. 
 
 ## 2.3 Assumptions and Dependencies
++ **Versionskontrolle:** GitHub
 + **Entwicklungsumgebung:** Eclipse
 + **Programmiersprachen:** Java (1.8)
 + **Weitere Programmierbibliotheken:** OpenCV/JavaCV
@@ -57,11 +67,18 @@ TBD
 Das folgende Kapitel enthält die funktionalen und qualitativen Anforderungen.
 
 ## 3.1 Functionality 
-Sämtliche Funktionen werden über die Webseite ausgeführt.
+Sämtliche Funktionen werden über die Webseite ausgeführt. Bis auf die Loginfunktion (3.1.1 Login) ist es notwendig eingeloggt zu sein, um die unten aufgeführten Funktionen nutzen zu können. Es wird im weiteren Verlauf des Dokumentes darauf verzichtet dies zu erwähnen.
 
 ### 3.1.1 Login
+Die Anwendung muss über eine Loginfunktion auf der Webseite verfügen. Es werden zwei Benutzertypen unterschieden: Benutzer und Admin. Zu jedem Benutzertyp wird es nur einen Account geben, der von mehreren Anwendern gleichzeitig benutzt werden kann.
 ### 3.1.2 Logout
+Die Anwendung muss über eine Logoutfunktion verfügen.
 ### 3.1.3 Upload image
+Die Anwendung muss über eine Funktion verfügen ein Bild hochzuladen. Das hochgeladene Bild wird für weitere Funktionen benötigt.
+### 3.1.7 Detect face
+Die Anwendung muss über eine Funktion verfügen, die ermöglicht, dass aus dem hochgeladenen Bild menschliche Gesichter erkannt werden.
+### 3.1.10 Label image
+### 3.1.11 Save image
 ### 3.1.4 Browse images
 ### 3.1.5 Delete image(s)
 ### 3.1.6 Label image(s) with hashtags
