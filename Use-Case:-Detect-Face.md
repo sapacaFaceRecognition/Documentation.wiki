@@ -1,1 +1,32 @@
-bla
+TODO:
++ ÜBERSCHRIFT EINFÜGEN
++ TABLE OF CONTENT
+
+# Use Case Specification: Detect Face
+
+# 1. Detect Face
+## 1.1 Brief Description
+tbd
+
+# 2. Flow of Events
+## 2.1 Basic Flow
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Schaubilder/UC_detectface.png)
+In dem Use Case “Detect Face” startet der User die Gesichtserkennung. Zuerst wird die Kamera gestartet und ein Bild aufgenommen,  nun werden per Algorithmus Gesichter in diesem 
+
+## 2.2 Alternative Flows
++ **Kein Gesicht erkannt**: Dem User wird die Option zur Verfügung gestellt ein neues Bild hochzuladen oder den Vorgang abzubrechen.
++ **Verifizierung des Gesichtes durch den User**: Der User entscheidet, ob ein Gesicht richtig erkannt wurde. In dem Fall, dass das Gesicht richtig erkannt wurde, wird es weiter bearbeitet. Falls nicht, wird dem User ein neuer Versuch angeboten.
+
+# 3. Special Requirements
+tbd
+
+# 4. Preconditions
+## 4.1 Angemeldeter Benutzer
+Der Benutzer muss angemeldet sein, um die “Detect-Face”-Funktion nutzen zu können.
+
+# 5. Postconditions
+## 5.1 Speichern des Gesichtes
+Der Benutzer hat die Möglichkeit, das Bild des erkannten Gesichtes auf der Datenbank zu speichern.
+
+# 6. Extension Points 
+tbd
