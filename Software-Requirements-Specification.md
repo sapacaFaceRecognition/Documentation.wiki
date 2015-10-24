@@ -75,9 +75,11 @@ Die Anwendung muss über eine Loginfunktion auf der Webseite verfügen. Es werde
 Die Anwendung muss über eine Logoutfunktion verfügen.
 ### 3.1.3 Upload image
 Die Anwendung muss über eine Funktion verfügen ein Bild hochzuladen. Das hochgeladene Bild wird für weitere Funktionen benötigt.
+[Use Case: Upload Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Detect-Face)
 ### 3.1.7 Detect face
 Die Anwendung muss über eine Funktion verfügen, die ermöglicht, dass aus dem hochgeladenen Bild menschliche Gesichter erkannt werden.
 ### 3.1.10 Label image
+[Use Case: Label Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Label-Image)
 ### 3.1.11 Save image
 ### 3.1.4 Browse images
 ### 3.1.5 Delete image(s)
