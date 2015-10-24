@@ -7,6 +7,7 @@ TODO:
 # 1. Label Image
 ## 1.1 Brief Description
 tbd
+![](https://github.com/sapacaFaceRecognition/Documentation/blob/master/Mockup/Pictures/Label.png?raw=true)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
