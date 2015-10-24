@@ -21,7 +21,10 @@ NA
 
 # 4. Preconditions
 ## 4.1 Upload Image
-Ein User muss ein Bild hochladen, um das Bild labeln zu können.
+Ein User muss ein Bild hochladen haben, um das Bild labeln zu können.
+
+## 4.2 Gesichter erkannt
+Es muss min. ein Gesicht auf dem hochgeladenen Bild erkannt worden sein.
 
 # 5. Postconditions
 ## 5.1 Speichern des Gesichtes
