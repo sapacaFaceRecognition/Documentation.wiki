@@ -1,1 +1,30 @@
-bla
+TODO:
++ ÜBERSCHRIFT EINFÜGEN
++ TABLE OF CONTENT
+
+# Use Case Specification: Label Image
+
+# 1. Label Image
+## 1.1 Brief Description
+tbd
+
+# 2. Flow of Events
+## 2.1 Basic Flow
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Schaubilder/UC_labelimage.png)
+
+## 2.2 Alternative Flows
++ **Eingabe nicht gültig**: Dem Benutzer wird eine Fehlermeldung angezeigt.
+
+# 3. Special Requirements
+NA
+
+# 4. Preconditions
+## 4.1 Upload Image
+Ein User muss ein Bild hochladen, um das Bild labeln zu können.
+
+# 5. Postconditions
+## 5.1 Speichern des Gesichtes
+Der Benutzer hat die Möglichkeit, das Bild mit den angefügten Informationen des erkannten Gesichtes auf der Datenbank zu speichern.
+
+# 6. Extension Points 
+tbd
