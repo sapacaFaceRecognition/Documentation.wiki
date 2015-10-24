@@ -7,6 +7,7 @@ TODO:
 # 1. Detect Face
 ## 1.1 Brief Description
 tbd
+![](https://github.com/sapacaFaceRecognition/Documentation/blob/master/Mockup/Pictures/Detecting.png?raw=true)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
