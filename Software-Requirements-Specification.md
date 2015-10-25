@@ -144,7 +144,8 @@ NA
 ## 3.10 Licensing Requirements
 NA
 ## 3.11 Legal, Copyright, and Other Notices
-TBD
+The software is free available on GitHub.
+
 ## 3.12 Applicable Standards
 TBD
 # 4. Supporting Information
