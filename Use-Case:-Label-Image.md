@@ -1,7 +1,3 @@
-TODO:
-+ ÜBERSCHRIFT EINFÜGEN
-+ TABLE OF CONTENT
-
 # Use Case Specification: Label Image
 
 # 1. Label Image
