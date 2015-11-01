@@ -13,7 +13,10 @@ tbd
 ## 2.1 Basic Flow
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Schaubilder/UC_detectface.png)
 
-In dem Use Case “Detect Face” startet der User die Gesichtserkennung. Zuerst wird die Kamera gestartet und ein Bild aufgenommen,  nun werden per Algorithmus Gesichter in diesem 
+In dem Use Case “Detect Face” startet der User die Gesichtserkennung. Zuerst wird die Kamera gestartet und ein Bild aufgenommen,  nun werden per Algorithmus Gesichter in diesem gesucht. Falls ein Gesicht erkannt wurde muss es durch den User verifiziert werden, anschließend wird es so manipuliert das nur noch das Gesicht zu sehen ist. Falls alles erfolgreich war bekommt der User eine Bestätigungsnachricht.
+
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/detect_face.png)
+
 
 ## 2.2 Alternative Flows
 + **Kein Gesicht erkannt**: Dem User wird die Option zur Verfügung gestellt, ein neues Bild hochzuladen oder den Vorgang abzubrechen.
