@@ -1,7 +1,3 @@
-TODO:
-+ ÜBERSCHRIFT EINFÜGEN
-+ TABLE OF CONTENT
-
 # Use Case Specification: Detect Face
 
 # 1. Detect Face
