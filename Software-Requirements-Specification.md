@@ -77,7 +77,7 @@ Die Anwendung muss über eine Logoutfunktion verfügen.
 Die Anwendung muss über eine Funktion verfügen ein Bild hochzuladen. Das hochgeladene Bild wird für weitere Funktionen benötigt.
 ### 3.1.7 Detect face
 Die Anwendung muss über eine Funktion verfügen, die ermöglicht, dass aus dem hochgeladenen Bild menschliche Gesichter erkannt werden.
-[Use Case: Upload Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Detect-Face)
+[Use Case: Detect Face](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Detect-Face)
 ### 3.1.10 Label image
 [Use Case: Label Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Label-Image)
 ### 3.1.11 Save image
