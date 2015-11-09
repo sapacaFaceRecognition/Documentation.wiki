@@ -7,7 +7,7 @@ tbd
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Schaubilder/UC_labelimage.png)
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_labelimage.png)
 
 Beim Use Case "Label Image" werden mit Hilfe der User Eingabe Gesichter gelabelt. Gespeichert werden hierfür der Name, die Nationalität und der Ort des erkannten Gesichtes. Anschließend wird die Eingabe verifiziert, bei einem Fehler wird der Nutzer auf diesen aufmerksam gemacht. Andernfalls bekommt der User eine Bestätigungsnachricht.
 
