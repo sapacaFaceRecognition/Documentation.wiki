@@ -1,5 +1,3 @@
-# Use Case Specification: Detect Face
-
 # 1. Detect Face
 ## 1.1 Brief Description
 tbd
