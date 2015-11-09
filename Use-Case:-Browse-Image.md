@@ -1,4 +1,4 @@
-# 1. Detect Face
+# 1. Browse Image
 ## 1.1 Brief Description
 tbd
 
