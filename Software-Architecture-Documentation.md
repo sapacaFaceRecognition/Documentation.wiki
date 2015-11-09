@@ -18,5 +18,7 @@ n/a
 ## 8.1 Overview
 ## 8.2 Layers
 # 9. Data View
+n/a
 # 10. Size and Performance
+n/a
 # 11. Quality
