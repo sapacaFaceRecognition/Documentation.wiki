@@ -7,6 +7,7 @@
 # 2. Architectual Representation
 # 3. Architectual Goals and Constraints
 # 4. Use-Case View
+n/a
 ## 4.1 USe-Case Realizations
 # 5. Logical View
 ## 5.1 Overview
