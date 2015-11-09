@@ -1,5 +1,3 @@
-# Use Case Specification: Label Image
-
 # 1. Label Image
 ## 1.1 Brief Description
 tbd
