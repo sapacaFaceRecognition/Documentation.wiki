@@ -1,7 +1,8 @@
 # 1. Delete Image
 ## 1.1 Brief Description
 tbd
-![Delete Image Mockup](https://github.com/sapacaFaceRecognition/Documentation/blob/master/Mockup/Pictures/Delete%Image.png?raw=true)
+
+![Delete Image Mockup](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Delete%20Image.png)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
@@ -27,4 +28,4 @@ Der User muss über die nötigen Berechtigungen verfügen um ein Image löschen 
 Das Image muss von der Datenbank gelöscht sein und auch auf dem Webinterface nicht mehr anzeigbar sein.
 
 # 6. Extension Points 
-tbd
+na
