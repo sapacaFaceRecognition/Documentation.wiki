@@ -1,25 +1,30 @@
 # 1. Delete Image
 ## 1.1 Brief Description
 tbd
-
---> Mockup erstellen
+![Delete Image Mockup](https://github.com/sapacaFaceRecognition/Documentation/blob/master/Mockup/Pictures/Delete%Image.png?raw=true)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
 ![UC Browse Image](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_deleteimage.png)
 
+In dem Use Case "Delete Image" löscht der User ein Image aus der Datenbank. Zuerst wird geprüft ob der User die Berechtigung besitzt, falls dieser dazu berechtigt ist wird das Image aus der Datenbank gelöscht und die Seite neu geladen. Anschließend wird der User über das erfolgreiche Löschen des Images informiert.
 
 ## 2.2 Alternative Flows
-tbd
+* **User hat keine Berechtigung**: Falls der User um nicht ausreichende Berechtigung zum Löschen eines Images verfügt bekommt er eine Benachrichtigung das er nicht dazu berechtigt ist.
 
 # 3. Special Requirements
-tbd
+na
 
 # 4. Preconditions
-tbd
+## 4.1 Angemeldeter User
+Der User muss angemeldet sein um ein Image löschen zu können.
+
+## 4.2 Berechtigung
+Der User muss über die nötigen Berechtigungen verfügen um ein Image löschen zu können.
 
 # 5. Postconditions
-tbd
+## 5.1 Gelöschtes Image
+Das Image muss von der Datenbank gelöscht sein und auch auf dem Webinterface nicht mehr anzeigbar sein.
 
 # 6. Extension Points 
 tbd
