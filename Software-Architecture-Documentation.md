@@ -10,34 +10,39 @@ MVC - Model View Controller
 Dokumente: https://github.com/sapacaFaceRecognition/Documentation
 
 ## 1.4 Overview
-Das restliche Dokument  
+Das restliche Dokument beschreibt die Architektur des Projektes SAPACA - FaceRecognition.
 # 2. Architectual Representation
-
-Das Projekt 'SAPACA - Face Recognition' benutzt MVC als Entwurfsmodell.
-
+Das Projekt 'SAPACA - Face Recognition' benutzt MVC als Entwurfsmodell. Für die Umsetzung des MVC Entwurfmodells wird das Framework Spring MVC verwendet.
 # 3. Architectual Goals and Constraints
-Für das Projekt wird das Framework Spring MVC verwendet
+Ziel des MVC-Entwurfmodells ist es, die Darstellung, Eingaben und Datenverarbeitung zu trennen. Durch das Entwurfsmodell wird das Gesamtsystem flexibel gegen Änderungen, die sich auf die Darstellung, Datenverarbeitung oder Eingabeführung beziehen.
 
 # 4. Use-Case View
 n/a
 # 5. Logical View
 ## 5.1 Overview
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20Diagramm.PNG)
+Das folgende Bild zeigt das UML Diagramm mit dem MVC-Modell. Die View taucht nicht im UML-Diagramm auf, da diese durch HTML-Files realisiert wird.
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20DiagrammAufgeteilt.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20DiagrammAufgeteilt.png
 ## 5.2 Architectually Significant Design Packages
+### 5.2.1 Model
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png
+### 5.2.2 View
 
-[For each significant package, include a subsection with its name, its brief description, and a diagram with all significant classes and packages contained within the package. 
-For each significant class in the package, include its name, brief description, and, optionally, a description of some of its major responsibilities, operations, and attributes.]
+### 5.2.3 Controller
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png
+### 5.2.4 Database
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Db.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Db.png
 
 # 6. Process View
 
 n/a
 
 # 7. Deployment View
-
--->  if you have a server/client architecture, you need to show where the parts are deployed. Even if you don't have anything complex, hand in this diagram - use correct UML
-[This section describes one or more physical network (hardware) configurations on which the software is deployed and run. It is a view of the Deployment Model. At a minimum for each configuration it should indicate the physical nodes (computers, CPUs) that execute the software and their interconnections (bus, LAN, point-to-point, and so on.) Also include a mapping of the processes of the Process View onto the physical nodes.]
+TBD
 # 8. Implementation View
 n/a
 # 9. Data View
-
-Datenbankzeugs
+tbd
