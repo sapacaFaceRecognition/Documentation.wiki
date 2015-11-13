@@ -1,8 +1,7 @@
 # 1. Browse Image
 ## 1.1 Brief Description
 tbd
-
---> Mockup erstellen
+![UC Browse Image Mockup](https://github.com/sapacaFaceRecognition/Documentation/blob/master/Mockup/Pictures/Browse%Image.png?raw=true)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
