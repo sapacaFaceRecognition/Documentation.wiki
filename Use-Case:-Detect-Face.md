@@ -17,7 +17,7 @@ In dem Use Case “Detect Face” startet der User die Gesichtserkennung. Zuerst
 + **Verifizierung des Gesichtes durch den User**: Der User entscheidet, ob ein Gesicht richtig erkannt wurde. In dem Fall, dass das Gesicht richtig erkannt wurde, wird es weiter bearbeitet. Falls nicht, wird dem User ein neuer Versuch angeboten.
 
 # 3. Special Requirements
-tbd
+na
 
 # 4. Preconditions
 ## 4.1 Angemeldeter Benutzer
@@ -28,4 +28,4 @@ Der Benutzer muss angemeldet sein, um die “Detect-Face”-Funktion nutzen zu k
 Der Benutzer hat die Möglichkeit, das Bild des erkannten Gesichtes auf der Datenbank zu speichern.
 
 # 6. Extension Points 
-tbd
+na
