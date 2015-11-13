@@ -17,11 +17,11 @@ In dem Use Case "Browse Image" kann der User die bereits gespeicherten Bilder be
 tbd
 
 # 4. Preconditions
-## Größe der Datenbank
+## 4.1 Größe der Datenbank
 In der Datenbank muss mindestens ein oder mehr erkannte Gesichter gespeichert sein.
 
 # 5. Postconditions
-## Browsen der Images
+## 5.1 Browsen der Images
 Nach dem erfolgreichen Laden der Bilder aus der Datenbank kann der User sich alle erkannten Gesichter ansehen.
 
 # 6. Extension Points 
