@@ -1,9 +1,3 @@
-**SAPACA** <br>
-**Software Requirements Specification** <br>
-**Version 0.2**
-
-**TABLE OF CONTENT**
-
 # 1. Introduction
 Dieses Dokument beschreibt die SRS für die Anwendung “SAPACA - FaceRecognition”.
 Im folgenden Kapitel wird beschrieben und erklärt, was dieses SRS Dokument beinhaltet. Ebenso wird auf die Absicht (1.1. Purpose), Definitionen/Akronyme (1.3. Definitions, Acronyms, and Abbreviations) und Referenzen (1.4. References) eingegangen.
