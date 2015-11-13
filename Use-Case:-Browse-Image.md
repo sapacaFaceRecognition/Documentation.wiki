@@ -1,7 +1,13 @@
 # 1. Browse Image
 ## 1.1 Brief Description
 tbd
-![UC Browse Image Mockup](https://github.com/sapacaFaceRecognition/Documentation/blob/master/Mockup/Pictures/Browse%Image.png?raw=true)
+
+Ansicht von einem Image
+![UC Browse Image Mockup (One Pic)](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Browse%20Images%20(One%20Pic).png)
+
+Ansicht von allen Images
+![UC Browse Image Mockup (All Pics)]
+(https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Browse%20Images%20(All%20Pics).png)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
@@ -13,7 +19,7 @@ In dem Use Case "Browse Image" kann der User die bereits gespeicherten Bilder be
 * **Fehler beim Laden**: Falls ein Fehler beim Laden aus der Datenbank auftreten sollte, wird dem User vorgeschlagen die Webseite neu zu laden oder es später erneut zu probieren.
 
 # 3. Special Requirements
-tbd
+na
 
 # 4. Preconditions
 ## 4.1 Größe der Datenbank
@@ -24,4 +30,4 @@ In der Datenbank muss mindestens ein oder mehr erkannte Gesichter gespeichert se
 Nach dem erfolgreichen Laden der Bilder aus der Datenbank kann der User sich alle erkannten Gesichter ansehen.
 
 # 6. Extension Points 
-tbd
+na
