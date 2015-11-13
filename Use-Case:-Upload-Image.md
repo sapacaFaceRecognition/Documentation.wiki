@@ -1,25 +1,27 @@
 # 1. Upload Image
 ## 1.1 Brief Description
 tbd
-
---> Mockup erstellen
+![Upload Image Mockup](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Upload%20Image.png)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
 ![UC Browse Image](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_uploadimage.png)
 
+In dem Use Case "Upload Image" kann der User ein Bild hochladen. Es öffnet sich ein FileChooser, nach dem Auswählen des hochzuladendem Image bestätigt der User seine Eingabe. Anschließend wird das Bild hochgeladen und auf der Datenbank gespeichert.
 
 ## 2.2 Alternative Flows
-tbd
+* **Fehlerhafter Upload**: Falls ein Fehler beim Upload auftritt wird der User darüber benachrichtigt.
 
 # 3. Special Requirements
-tbd
+na
 
 # 4. Preconditions
-tbd
+## 4.1 Angemeldeter Benutzer
+Der Benutzer muss angemeldet sein, um ein Image hochladen zu können.
 
 # 5. Postconditions
-tbd
+## 5.1 Image auf Datenbank
+Bei einem erfolgreichem Upload des Images ist anschließend das Image auf der Datenbank gespeichert.
 
 # 6. Extension Points 
-tbd
+na
