@@ -21,7 +21,7 @@ n/a
 # 5. Logical View
 ## 5.1 Overview
 Das folgende Bild zeigt das UML Diagramm mit dem MVC-Modell. Die View taucht nicht im UML-Diagramm auf, da diese durch HTML-Files realisiert wird.
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20DiagrammAufgeteilt.png)
+![](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/images/mvc.png)
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20DiagrammAufgeteilt.png
 ## 5.2 Architectually Significant Design Packages
 ### 5.2.1 Model
