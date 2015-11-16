@@ -12,7 +12,7 @@ Dokumente: https://github.com/sapacaFaceRecognition/Documentation
 ## 1.4 Overview
 Das restliche Dokument beschreibt die Architektur des Projektes SAPACA - FaceRecognition.
 # 2. Architectual Representation
-Das Projekt 'SAPACA - Face Recognition' benutzt MVC als Entwurfsmodell. Für die Umsetzung des MVC Entwurfmodells wird das Framework Spring MVC verwendet.
+Das Projekt 'SAPACA - Face Recognition' benutzt MVC als Entwurfsmodell. Für die Umsetzung des MVC Entwurfmodells wird das Framework Spring Web MVC verwendet.
 # 3. Architectual Goals and Constraints
 Ziel des MVC-Entwurfmodells ist es, die Darstellung, Eingaben und Datenverarbeitung zu trennen. Durch das Entwurfsmodell wird das Gesamtsystem flexibel gegen Änderungen, die sich auf die Darstellung, Datenverarbeitung oder Eingabeführung beziehen.
 
