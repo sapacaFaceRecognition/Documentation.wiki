@@ -1,3 +1,10 @@
+### [1. Introduction](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#1-introduction)
+### [1.2 Purpose](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#1.2-purpose)
+### [1.3 Scope](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#1.3-scope)
+### [1.4 Definitions, Acronyms and Abbreviations](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#1.4-Definitions,-Acronyms-and-Abbreviations)
+#### [1.4.1 Acronyms and Abbreviations](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#1.4.1-Acronyms-and-Abbreviations)
+#### [1.4.2 Defintions](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#1.4.2-Definitions)
+
 # 1. Introduction
 Dieses Dokument beschreibt die SRS für die Anwendung “SAPACA - FaceRecognition”.
 Im folgenden Kapitel wird beschrieben und erklärt, was dieses SRS Dokument beinhaltet. Ebenso wird auf die Absicht (1.1. Purpose), Definitionen/Akronyme (1.3. Definitions, Acronyms, and Abbreviations) und Referenzen (1.4. References) eingegangen.
@@ -9,7 +16,7 @@ Es wird ebenfalls auf Hardwareabhängigkeiten, Softwareabhängigkeiten und ander
 ## 1.3 Scope
 “SAPACA - FaceRecognition” ist eine Anwendung, die benutzt werden kann, um Gesichter auf Bildern zu erkennen. Des Weiteren sollen auch die erkannten Gesichter einer Person zugeordnet werden, sofern diese in der Datenbank existiert.
 
-## 1.4 Definitions, Acronyms, and Abbreviations
+## 1.4 Definitions, Acronyms and Abbreviations
 ###1.4.1 Acronyms, Abbreviations
 + **CV** - Computer Vision
 + **NA** - Not applicable
