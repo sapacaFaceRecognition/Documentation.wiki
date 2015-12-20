@@ -1,10 +1,10 @@
 ### [1. Introduction](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#1-introduction-1)
-#### [1.2 Purpose](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#12-purpose-1)
-#### [1.3 Scope](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#13-scope-1)
-#### [1.4 Definitions, Acronyms and Abbreviations](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#14-definitions,-acronyms-and-abbreviations-1)
-##### [1.4.1 Acronyms and Abbreviations](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#141-acronyms-abbreviations-1)
-##### [1.4.2 Defintions](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#142-definitions-1)
-#### [1.5 Overview](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#15-overview-1)
+#### [1.1 Purpose](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#12-purpose-1)
+#### [1.2 Scope](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#13-scope-1)
+#### [1.3 Definitions, Acronyms and Abbreviations](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#14-definitions,-acronyms-and-abbreviations-1)
+##### [1.3.1 Acronyms and Abbreviations](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#141-acronyms-abbreviations-1)
+##### [1.3.2 Defintions](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#142-definitions-1)
+#### [1.4 Overview](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#15-overview-1)
 ### [2. Overall Description](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#2-overall-description-1)
 #### [2.1 Our Vision](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#21-our-vision-1)
 #### [2.2 Use Case Model Survey](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#22-use-case-model-survey-1)
@@ -46,27 +46,36 @@
 Dieses Dokument beschreibt die SRS für die Anwendung “SAPACA - FaceRecognition”.
 Im folgenden Kapitel wird beschrieben und erklärt, was dieses SRS Dokument beinhaltet. Ebenso wird auf die Absicht (1.1. Purpose), Definitionen/Akronyme (1.3. Definitions, Acronyms, and Abbreviations) und Referenzen (1.4. References) eingegangen.
 
-## 1.2 Purpose
+## 1.1 Purpose
 Die Absicht (Purpose) dieses SRS-Dokumentes ist es, eine detaillierte Beschreibung der Anforderungen für die Anwendung “SAPACA - FaceRecognition” zu geben. Das Dokument wird die einzelnen Funktionen, sowie das Userinterface über die Webseite beschreiben. 
 Es wird ebenfalls auf Hardwareabhängigkeiten, Softwareabhängigkeiten und andere Abhängigkeiten eingegangen.
 
-## 1.3 Scope
+## 1.2 Scope
 “SAPACA - FaceRecognition” ist eine Anwendung, die benutzt werden kann, um Gesichter auf Bildern zu erkennen. Des Weiteren sollen auch die erkannten Gesichter einer Person zugeordnet werden, sofern diese in der Datenbank existiert.
 
-## 1.4 Definitions, Acronyms and Abbreviations
-###1.4.1 Acronyms, Abbreviations
+## 1.3 Definitions, Acronyms and Abbreviations
+###1.3.1 Acronyms, Abbreviations
 + **CV** - Computer Vision
 + **NA** - Not applicable
 + **SRS** - Software Requirements Specification
 + **TBD** - To be determined 
 + **UC** - Use Case
 
-###1.4.2 Definitions
+###1.3.2 Definitions
 + **Face Detection** - 
 + **Face Recognition** - 
 + **Facial Database** - (zu deutsch: "Gesichtsdatenbank") Eine Datenbank, in der erkannte Gesichter mit zusätzlichen Informationen (Name, Nationalität, Alter) gespeichert werden. Die Facial Database wird verwendet, um erkannte Gesichter einer Person zuordnen zu können.
 + **OpenCV** - OpenCV ist eine freie Programmierbibliothek, die Algorithmen zur Bildverarbeitung und Computer Vision (zu deutsch: "maschinelles Sehen") enthält.
 
+## 1.4 Documents
+
+| Document  |  Origin |
+|---|---|
+| Blog  | http://www.sapacablog.wordpress.com  |
+| Software Requirements Specification | https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification |
+|  Jira | http://193.196.7.27:8080/secure/RapidBoard.jspa?rapidView=7&projectKey=SAVI&view=planning  |
+| Class Diagram | https://github.com/sapacaFaceRecognition/Documentation/blob/master/Class%20Diagramm/Class%20Diagramm.PNG |
+|Gantt Chart | https://github.com/sapacaFaceRecognition/Documentation/raw/master/MS%20Project/FaceRecognition_Projektplannung_wddkew.pdf |
 ## 1.5 Overview
 Der Rest des Dokumentes gliedert sich in drei weitere Kapitel. Im zweiten Kapitel wird auf den Systemaufbau und die Funktionalitäten der Anwendung eingegangen. Kapitel drei enthält die Requirements der Anwendung. In Kapitel vier werden weiterführende Informationen aufgeführt.
 
