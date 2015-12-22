@@ -43,6 +43,8 @@ Das folgende Bild zeigt das UML Diagramm mit dem MVC-Modell. Die View taucht nic
 ![](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/images/mvc.png)
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20DiagrammAufgeteilt.png
 ## 5.2 Architectually Significant Design Packages
+### 5.2.0 Complete 
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/ClassDiagramAufgeteilt.PNG)
 ### 5.2.1 Model
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png)
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png
