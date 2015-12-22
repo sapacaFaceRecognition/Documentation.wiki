@@ -1,6 +1,6 @@
 # 1. Delete Image
 ## 1.1 Brief Description
-tbd
+Ein gespeichertes Bild soll durch einen Benutzer gelöscht werden können.
 
 ![Delete Image Mockup](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Delete%20Image.png)
 
@@ -8,8 +8,12 @@ tbd
 ## 2.1 Basic Flow
 ![UC Browse Image](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_deleteimage.png)
 
-In dem Use Case "Delete Image" löscht der User ein Image aus der Datenbank. Zuerst wird geprüft ob der User die Berechtigung besitzt, falls dieser dazu berechtigt ist wird das Image aus der Datenbank gelöscht und die Seite neu geladen. Anschließend wird der User über das erfolgreiche Löschen des Images informiert.
+In dem Use Case "Delete Image" löscht der User (Rolle Admin) ein Image aus der Datenbank. Zuerst wird geprüft ob der User die Berechtigung besitzt, falls dieser dazu berechtigt ist wird das Image aus der Datenbank gelöscht und die Seite neu geladen. Anschließend wird der User über das erfolgreiche Löschen des Images informiert.
 
+### 2.1.1 Feature File
+
+### 2.1.2 Feature File Log
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/DeleteImageLog.png)
 ## 2.2 Alternative Flows
 * **User hat keine Berechtigung**: Falls der User um nicht ausreichende Berechtigung zum Löschen eines Images verfügt bekommt er eine Benachrichtigung das er nicht dazu berechtigt ist.
 
