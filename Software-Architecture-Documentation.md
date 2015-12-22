@@ -11,7 +11,6 @@
 ##### [5.2.1 Model](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Architecture-Documentation#521-model-1)
 ##### [5.2.2 View](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Architecture-Documentation#522-view-1)
 ##### [5.2.3 Controller](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Architecture-Documentation#523-controller-1)
-##### [5.2.4 Database](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Architecture-Documentation#524-database-1)
 ### [6. Process View](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Architecture-Documentation#6-process-view-1)
 ### [7. Deployment View](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Architecture-Documentation#7-deployment-view-1)
 ### [8. Implementation View](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Architecture-Documentation#8-implementation-view-1)
@@ -54,16 +53,13 @@ https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Cla
 ### 5.2.3 Controller
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png)
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png
-### 5.2.4 Database
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Db.png)
-https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Db.png
 
 # 6. Process View
 
 n/a
 
 # 7. Deployment View
-TBD
+Unser Model, unsere View sowie auch unser Controller laufen auf unserem Server, wie man im Abschnitt 5.2.0 sehen kann. Mehr als diese Klassen und HTML-Dateien werden für das starten unserer Anwendung nicht benötigt.
 # 8. Implementation View
 n/a
 # 9. Data View
