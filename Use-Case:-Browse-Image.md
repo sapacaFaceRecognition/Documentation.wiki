@@ -1,7 +1,6 @@
 # 1. Browse Image
 ## 1.1 Brief Description
-tbd
-
+Alle gespeicherten Bilder in der Datenbank sollen angezeigt werden.
 Ansicht von einem Image
 ![UC Browse Image Mockup (One Pic)](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Browse%20Images%20(One%20Pic).png)
 
@@ -14,6 +13,12 @@ Ansicht von allen Images
 ![UC Browse Image](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_browseimage.png)
 
 In dem Use Case "Browse Image" kann der User die bereits gespeicherten Bilder betrachten. Nach Aufrufen der Webseite werden alle erkannten Bilder aus der Datenbank geladen und dem Webinterface übergeben. Falls beim Laden ein Fehler auftritt bekommt der Benutzer eine Fehlermeldung ausgegeben.
+
+### 2.1.1 Feature File
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/BrowseImage.png)
+
+### 2.1.2 Feature File Log
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/BrowseImageLog.png)
 
 ## 2.2 Alternative Flows
 * **Fehler beim Laden**: Falls ein Fehler beim Laden aus der Datenbank auftreten sollte, wird dem User vorgeschlagen die Webseite neu zu laden oder es später erneut zu probieren.
