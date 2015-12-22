@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Cla
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png)
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png
 ### 5.2.2 View
-
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/view.png)
 ### 5.2.3 Controller
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png)
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png
