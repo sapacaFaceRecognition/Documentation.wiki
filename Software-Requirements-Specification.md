@@ -10,7 +10,6 @@
 #### [2.2 Use Case Model Survey](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#22-use-case-model-survey-1)
 #### [2.3 Product Functions](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#23-product-functions-1)
 #### [2.4 User Characteristics](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#24-user-characteristics-1)
-#### [2.5 Requirement Subsets](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#25-requirement-subsets-1)
 ### [3 Specific Requirements](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#3-specific-requirements-1)
 #### [3.1 Functionality](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#31-functionality-1)
 ##### [3.1.1 Login](https://github.com/sapacaFaceRecognition/Documentation/wiki/Software-Requirements-Specification#311-login-1)
@@ -44,7 +43,7 @@
 
 # 1. Introduction
 Dieses Dokument beschreibt die SRS für die Anwendung “SAPACA - FaceRecognition”.
-Im folgenden Kapitel wird beschrieben und erklärt, was dieses SRS Dokument beinhaltet. Ebenso wird auf die Absicht (1.1. Purpose), Definitionen/Akronyme (1.3. Definitions, Acronyms, and Abbreviations) und Referenzen (1.4. References) eingegangen.
+Im folgenden Kapitel wird beschrieben und erklärt, was das SRS Dokument beinhaltet. Ebenso wird auf die Absicht (1.1. Purpose), Definitionen/Akronyme (1.3. Definitions, Acronyms, and Abbreviations) und Referenzen (1.4. References) eingegangen.
 
 ## 1.1 Purpose
 Die Absicht (Purpose) dieses SRS-Dokumentes ist es, eine detaillierte Beschreibung der Anforderungen für die Anwendung “SAPACA - FaceRecognition” zu geben. Das Dokument wird die einzelnen Funktionen, sowie das Userinterface über die Webseite beschreiben. 
@@ -62,8 +61,8 @@ Es wird ebenfalls auf Hardwareabhängigkeiten, Softwareabhängigkeiten und ander
 + **UC** - Use Case
 
 ###1.3.2 Definitions
-+ **Face Detection** - 
-+ **Face Recognition** - 
++ **Face Detection** - Erkennung von Gesichtern auf Bildern
++ **Face Recognition** - Zuordnung der erkannten Gesichter zu tatsächlichen Personen
 + **Facial Database** - (zu deutsch: "Gesichtsdatenbank") Eine Datenbank, in der erkannte Gesichter mit zusätzlichen Informationen (Name, Nationalität, Alter) gespeichert werden. Die Facial Database wird verwendet, um erkannte Gesichter einer Person zuordnen zu können.
 + **OpenCV** - OpenCV ist eine freie Programmierbibliothek, die Algorithmen zur Bildverarbeitung und Computer Vision (zu deutsch: "maschinelles Sehen") enthält.
 
@@ -91,25 +90,36 @@ Die folgende Abbildung zeigt das Overall Use Case Diagramm.
 ![Overall Use Case Diagram](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UCD.jpg)
 
 ## 2.3 Product Functions
-Die Hauptfunktionen der Anwendung sind die Face Detection und Face Recognition. Ein Benutzer kann ein Bild hochladen, auf dem die Face Detection angewandt wird. Hierbei sollen menschliche Gesichter auf dem Bild erkannt und gekennzeichnet werden. Die erkannten Gesichter werden dem Benutzer als Bilder angezeigt und es ist möglich zusätzliche Informationen zu den einzelnen Gesichtern anzugeben (Name, Alter, Nationalität), mit denen die Bilder auf der Datenbank gespeichert werden. 
+### 2.3.1 Product Functions Semester 3
+- [Use Case Detect Face](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Detect-Face)
+- [Use Case Upload Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Upload-Image)
+- [Use Case Label Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Label-Image)
+- [Use Case Browse Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Browse-Image)
+- [Use Case Delete Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Delete-Image)
+### 2.3.2 Product Functions Semester 4
+- Recognize Face
+- Verify (recognized) person on Image
+- Label Image with hashtags
+- Bind to Google Search
+- Calculate probability of accuracy
+- Save manipulated image
 
 ## 2.4 User Characteristics
 Die Anwendung bezieht sich auf keine konkrete Zielgruppe. 
 
 ## 2.3 Assumptions and Dependencies
-+ **Versionskontrolle:** GitHub
++ **Versionskontrolle:** [GitHub](https://github.com/sapacaFaceRecognition)
 + **Entwicklungsumgebung:** Eclipse
-+ **Programmiersprachen:** Java (1.8)
++ **Programmiersprachen:** Java (1.8)/C++
 + **Weitere Programmierbibliotheken:** OpenCV/JavaCV
-+ **Datenbank:** MySQL bla Version?
-
-+ Gradle/Webinterface(HTML?)/Thymeleaf?/
++ **Datenbank:** MySQL 
++ **Testing:** Selenium/Gherkin, JUnit
++ **Build:** Gradle
++ **Scrum:** [JIRA](http://193.196.7.27:8080/projects/SAVI/summary)
 
 ## 2.4 Constraints
-Die Anwendung benötigt eine durchgehende Internetverbindung und einen modernen Internetbrowser (z.B. Google Chrome, Mozilla Firefox).
+Die Anwendung benötigt eine durchgehende/stabile Internetverbindung und einen modernen Internetbrowser (z.B. Google Chrome, Mozilla Firefox).
 
-## 2.5 Requirement subsets
-TBD
 # 3. Specific Requirements 
 Das folgende Kapitel enthält die funktionalen und qualitativen Anforderungen.
 
@@ -121,41 +131,41 @@ Die Anwendung muss über eine Loginfunktion auf der Webseite verfügen. Es werde
 ### 3.1.2 Logout
 Die Anwendung muss über eine Logoutfunktion verfügen.
 ### 3.1.3 Upload image
-Die Anwendung muss über eine Funktion verfügen ein Bild hochzuladen. Das hochgeladene Bild wird für weitere Funktionen benötigt.
-### 3.1.7 Detect face
-Die Anwendung muss über eine Funktion verfügen, die ermöglicht, dass aus dem hochgeladenen Bild menschliche Gesichter erkannt werden.
+Die Anwendung muss über eine Funktion verfügen ein Bild hochzuladen. Das hochgeladene Bild wird für weitere Funktionen benötigt. 
+[Use Case: Upload Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Upload-Image)
+### 3.1.4 Detect face
+Die Anwendung muss über eine Funktion verfügen Gesichter aus Bilder zu erkennen.
 [Use Case: Detect Face](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Detect-Face)
-### 3.1.10 Label image
+### 3.1.5 Label image
+Erkannte Gesichter sollen mit zusätzlichen Informationen zu der Person versehen werden.
 [Use Case: Label Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Label-Image)
-### 3.1.11 Save image
-### 3.1.4 Browse images
-### 3.1.5 Delete image(s)
-### 3.1.6 Label image(s) with hashtags
-### 3.1.7 Detect face
-### 3.1.8 Recognize Face
-### 3.1.9 Verify person on image
-### 3.1.10 Label image
-### 3.1.11 Save image
-### 3.1.12 Calculate probability of accuracy
-### 3.1.13 Save manipulated image
-### 3.1.14 Administrate database
-### 3.1.15 Configure Settings
-### 3.1.16 Instructions
+### 3.1.6 Browse images
+Alle erkannten Gesichter müssen über eine Funktion angezeigt werden.
+[Use Case: Browse Images](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Browse-Image)
+### 3.1.7 Delete image(s)
+Alle gespeicherten Gesichter sollen vom Benutzer Admin gelöscht werden können.
+[Use Case: Delete Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Delete-Image)
+### 3.1.8 Label image(s) with hashtags
+### 3.1.9 Recognize Face
+### 3.1.10 Verify (recognised) person on image
+### 3.1.11 Calculate probability of accuracy
+### 3.1.12 Save manipulated image
+### 3.1.13 Administrate database
+### 3.1.14 Configure Settings
 
 ## 3.2 Usability
 ## 3.2.1 Training Time
-Durch die intuitive Bedienung der Anwendung wird keine Training Time benötigt, was durch die Verwendung von aussagekräftigen Bezeichnern und bekannten Symbolen verwirklicht wird. Da es dennoch zu Unklarheiten kommen kann, wird eine Anleitung (Instructions) bereitgestellt.
+Durch die intuitive Bedienung der Anwendung wird keine Training Time benötigt, was durch die Verwendung von aussagekräftigen Bezeichnern und bekannten Symbolen verwirklicht wird. 
 
 ## 3.2.2 Hardware Requirements
 Zum Bedienen der Anwendung wird ein Computer mit einer stabilen Internetverbindung benötigt.
 
 ## 3.2.3 Software Requirements
-Es wird ein moderner Browser (z.B. Google Chrome, Mozilla Firefox) und eine aktuelle Version eines Betriebssystems (z.B. Windows oder Mac OS) benötigt. Des Weiteren wird Java VERSION benötigt.
+Es wird ein moderner Browser (z.B. Google Chrome, Mozilla Firefox) und eine aktuelle Version eines Betriebssystems (z.B. Windows oder Mac OS) benötigt. Des Weiteren wird die aktuellste Java Version benötigt.
 
 ## 3.3 Performance
-TBD
 ### 3.3.1 Response Time
-TBD
+Die Response Time hängt zum einen von der Prozessorleistung des Benutzers ab und zum anderen vom hochgeladenen Bild. Da verschiedene Faktoren des hochgeladenen Bildes (Bildqualität, Farbgebung, Histogramm...) die Response Time beeinflussen, können hier keine Angaben gemacht werden.
 ### 3.3.2 Throughput
 NA
 ### 3.3.3 Capacity
@@ -178,9 +188,10 @@ TBD
 ### 3.5.5 Bugs or Defect Rate
 TBD
 ## 3.6 Design Constraints
-TBD
+### 3.6.1 MVC Pattern
+Die Anwendung wird nach dem MVC Pattern implementiert.
 ## 3.7 On-line User Documentation and Help System Requirements
-Die Webseite der Anwendung wird intuitiv bedienbar gestaltet. Es wird aber dennoch eine Anleitung (Instructions) zur Verwendung der einzelnen Funktionen bereitgestellt.
+Die Webseite der Anwendung wird intuitiv bedienbar gestaltet. 
 
 ## 3.8 Purchased Components
 NA
@@ -191,7 +202,7 @@ NA
 ## 3.10 Licensing Requirements
 NA
 ## 3.11 Legal, Copyright, and Other Notices
-The software is free available on GitHub.
+Die Anwendung ist frei verfügbar auf GitHub.
 
 ## 3.12 Applicable Standards
 TBD
