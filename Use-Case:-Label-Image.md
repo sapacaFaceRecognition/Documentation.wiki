@@ -9,8 +9,10 @@ tbd
 
 Beim Use Case "Label Image" werden mit Hilfe der User Eingabe Gesichter gelabelt. Gespeichert werden hierfür der Name, die Nationalität und der Ort des erkannten Gesichtes. Anschließend wird die Eingabe verifiziert, bei einem Fehler wird der Nutzer auf diesen aufmerksam gemacht. Andernfalls bekommt der User eine Bestätigungsnachricht.
 
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/label_image.png)
-
+### 2.1.1 Feature File
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/LabelImage.png)
+### 2.1.2 Feature File Log
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/LabelImageLog.png)
 ## 2.2 Alternative Flows
 + **Eingabe nicht gültig**: Dem Benutzer wird eine Fehlermeldung angezeigt.
 
