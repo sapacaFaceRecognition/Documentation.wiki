@@ -12,6 +12,7 @@ In dem Use Case "Upload Image" kann der User ein Bild hochladen. Es öffnet sich
 ### 2.1.1 Feature File
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/UploadImage.png)
 ### 2.1.2 Feature File Log
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/UploadImageLog.png)
 
 ## 2.2 Alternative Flows
 * **Fehlerhafter Upload**: Falls ein Fehler beim Upload auftritt wird der User darüber benachrichtigt.
