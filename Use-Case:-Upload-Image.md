@@ -9,6 +9,10 @@ tbd
 
 In dem Use Case "Upload Image" kann der User ein Bild hochladen. Es öffnet sich ein FileChooser, nach dem Auswählen des hochzuladendem Image bestätigt der User seine Eingabe. Anschließend wird das Bild hochgeladen und auf der Datenbank gespeichert.
 
+### 2.1.1 Feature File
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/UploadImage.png)
+### 2.1.2 Feature File Log
+
 ## 2.2 Alternative Flows
 * **Fehlerhafter Upload**: Falls ein Fehler beim Upload auftritt wird der User darüber benachrichtigt.
 
