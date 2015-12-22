@@ -11,7 +11,7 @@ Ein gespeichertes Bild soll durch einen Benutzer gelöscht werden können.
 In dem Use Case "Delete Image" löscht der User (Rolle Admin) ein Image aus der Datenbank. Zuerst wird geprüft ob der User die Berechtigung besitzt, falls dieser dazu berechtigt ist wird das Image aus der Datenbank gelöscht und die Seite neu geladen. Anschließend wird der User über das erfolgreiche Löschen des Images informiert.
 
 ### 2.1.1 Feature File
-
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/DeleteImage.png)
 ### 2.1.2 Feature File Log
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/DeleteImageLog.png)
 ## 2.2 Alternative Flows
