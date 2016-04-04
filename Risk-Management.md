@@ -1,3 +1,9 @@
-Test2
-
-Test2
+| Klausurenphase                  | Zeitplanung des Projekts wird negativ,durch Klausurenphase beeinflusst.                                               | 75% | 10 | 7.5  | - Frühzeitige Planung von Aufgaben - Detailierte Planung - Weniger Requirements                | C |
+|---------------------------------|-----------------------------------------------------------------------------------------------------------------------|-----|----|------|------------------------------------------------------------------------------------------------|---|
+| Fehlendes Wissen,Teammitglieder | Fehlendes Wissen der Teammitglieder,führt dazu, dass UCs evtl nicht vollständig implementiert werden können.          | 60% | 9  | 5.4  | - Ständige Kommunikation zw.,Mitgliedern - Genaue Einschätzung der einzelnen Requirements      | S |
+| UC/Requirements nicht umsetzbar | UC/Req werden definiert, die aber wegen fehlendem Wissen oder technischer Unmöglichkeit nicht umgesetzt werden können | 50% | 10 | 5    | - Genaue Einschätzung der Req/UC - Umsetzbarkeit prüfen - Zu komplexe UC/Req streichen         | P |
+| Änderung der Requirements       | Requirements werden mehrfach abgeändert und dadurch wird Zeit verloren                                                | 50% | 9  | 4.5  | - Genaue Definition der Requirements - Ständige Evaluierung der Requirements                   | P |
+| Google bind API nicht umsetzbar | GBAPI liefert evtl. keine weiterverwendbare,Daten, wäre nicht umsetzbar                                               | 50% | 5  | 2.5  | - Frühzeitiges Implementieren und,ggf. Alternativen suchen                                     | C |
+| UC Kriterien nicht erfüllt      | UC Kriterien werden nicht erfüllt, weil,diese entweder zu aufwendig oder zu ungenau definiert wurden.                 | 25% | 9  | 2.25 | - Genaue Zeitplanung für UC am Anfang - Genaue Definition von UC - Frühzeitiges Implementieren | S |
+| Ausfall Mitglieder              | Mitglieder fallen z.B. wg. Krankheit aus                                                                              | 20% | 7  | 1.4  | - Detailierte Beschreibung der Aufgaben - Ständiger Austausch zw. Mitgliedern                  | S |
+| Fehler beim Mergen              | Durch fehlerhaftes Mergen von Branches auf GitHub können Fehler auf dem Master Branch entstehen                       | 5%  | 5  | 0.25 | - Sauberes Mergen von Branches - Mergen auf neuen branch                                       | C |
