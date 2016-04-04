@@ -5,21 +5,19 @@ Erkannte Gesichter werden für eine Google Bildsuche verwendet. Das erkannte Ges
 # 2. Flow of Events
 ## 2.1 Basic Flow
 
+Zunächst wird bei einem erkannten Gesicht durch den User auf den Button "Google Search" geklickt, es wird daraufhin eine Verbindung zu Google hergestellt und übermittelt das Bild des erkannten Gesichts. Es wird eine neue Google Bildersuche mit dem Bild gestartet. Die Ergebnisse werden dem User in Form einer neuen Seite dargestellt.
 ### 2.1.1 Feature File
-
 
 ### 2.1.2 Feature File Log
 
-
 ## 2.2 Alternative Flows
 
-
 # 3. Special Requirements
-
-
+na
 # 4. Preconditions
 ## 4.1 Google
 Für die Ausführung des Use Cases wird vorausgesetzt, dass Google erreichbar ist.
+## 4.2 
 
 # 5. Postconditions
 ## 5.1 Speichern der gefundenen Bilder
