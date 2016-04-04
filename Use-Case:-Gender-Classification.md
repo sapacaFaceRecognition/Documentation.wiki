@@ -1,5 +1,6 @@
 # 1. Use Case: Gender Classification
 ## 1.1 Brief Description
+Zu einem erkannten Gesicht wird das Geschlecht erkannt. 
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
@@ -17,9 +18,12 @@
 
 
 # 4. Preconditions
-
+## 4.1 Gesicht erkannt
+Es muss zuvor ein Gesicht erkannt worden sein.
 
 # 5. Postconditions
+## 5.1 Speichern des Attributs Geschlecht
+Das Attribut wird auf der Datenbank gespeichert.
 
 
 # 6. Extension Points 
