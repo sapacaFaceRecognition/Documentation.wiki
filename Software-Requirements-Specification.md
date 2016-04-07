@@ -96,6 +96,7 @@ Die folgende Abbildung zeigt das Overall Use Case Diagramm.
 - [Use Case Label Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Label-Image)
 - [Use Case Browse Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Browse-Image)
 - [Use Case Delete Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Delete-Image)
+
 ### 2.3.2 Product Functions Semester 4
 - [Use Case Gender Classification](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Gender-Classification)
 - [Use Case Bind to Google Search](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Bind-to-Google-Search)
