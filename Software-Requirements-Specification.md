@@ -97,12 +97,10 @@ Die folgende Abbildung zeigt das Overall Use Case Diagramm.
 - [Use Case Browse Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Browse-Image)
 - [Use Case Delete Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Delete-Image)
 ### 2.3.2 Product Functions Semester 4
-- Recognize Face
-- Verify (recognized) person on Image
-- Label Image with hashtags
-- Bind to Google Search
-- Calculate probability of accuracy
-- Save manipulated image
+- [Use Case Gender Classification](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Gender-Classification)
+- [Use Case Bind to Google Search](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Bind-to-Google-Search)
+- [Use Case Eye Detection](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Eye-Detection)
+- [Use Case Statistics](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Statistics) 
 
 ## 2.4 User Characteristics
 Die Anwendung bezieht sich auf keine konkrete Zielgruppe. 
