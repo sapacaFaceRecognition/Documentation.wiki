@@ -4,6 +4,7 @@ Zu einem erkannten Gesicht wird das Geschlecht erkannt.
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC2_genderclass.png)
 
 ### 2.1.1 Feature File
 
