@@ -4,6 +4,7 @@ Erkannte Gesichter werden für eine Google Bildsuche verwendet. Das erkannte Ges
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC2_googlesearch.png)
 
 Zunächst wird bei einem erkannten Gesicht durch den User auf den Button "Google Search" geklickt, es wird daraufhin eine Verbindung zu Google hergestellt und übermittelt das Bild des erkannten Gesichts. Es wird eine neue Google Bildersuche mit dem Bild gestartet. Die Ergebnisse werden dem User in Form einer neuen Seite dargestellt.
 ### 2.1.1 Feature File
