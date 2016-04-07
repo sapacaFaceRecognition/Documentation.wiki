@@ -5,7 +5,7 @@ Es werden Statistiken zur Anwendung bereit gestellt. Folgende Daten werden angez
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
-
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC2_statistics.png)
 ### 2.1.1 Feature File
 
 
