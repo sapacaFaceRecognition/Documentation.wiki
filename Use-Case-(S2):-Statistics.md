@@ -3,6 +3,8 @@
 
 Es werden Statistiken zur Anwendung bereit gestellt. Folgende Daten werden angezeigt: Gesamtanzahl der gespeicherten Bilder, durchschnittliche Rechenzeit des Algorithmus....
 
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Statistics.png)
+
 # 2. Flow of Events
 ## 2.1 Basic Flow
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC2_statistics.png)
