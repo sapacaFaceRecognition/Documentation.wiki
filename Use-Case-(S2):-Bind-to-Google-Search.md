@@ -4,6 +4,9 @@ Erkannte Gesichter werden für eine Google Bildsuche verwendet. Das erkannte Ges
 
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Label.png)
 
+Google Search Ergebnis Anzeige
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Google%20Search.png)
+
 # 2. Flow of Events
 ## 2.1 Basic Flow
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_bindtogooglesearch.png)
