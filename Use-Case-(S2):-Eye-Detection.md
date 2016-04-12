@@ -3,6 +3,8 @@
 
 Bei erkannten Gesichtern soll es möglich sein anschließend mit Hilfe eines Algorithmus die Augen zu erkennen und im Bild zu markieren.
 
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Label.png)
+
 # 2. Flow of Events
 ## 2.1 Basic Flow
 
