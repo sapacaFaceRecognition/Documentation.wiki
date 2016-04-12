@@ -2,6 +2,8 @@
 ## 1.1 Brief Description
 Erkannte Gesichter werden für eine Google Bildsuche verwendet. Das erkannte Gesicht wird für eine Google Bildersuche verwendet, die Ergebnisse werden in einer neuen Seite angezeigt.
 
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Label.png)
+
 # 2. Flow of Events
 ## 2.1 Basic Flow
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_bindtogooglesearch.png)
