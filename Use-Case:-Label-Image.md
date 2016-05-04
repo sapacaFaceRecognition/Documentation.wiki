@@ -31,4 +31,5 @@ Es muss min. ein Gesicht auf dem hochgeladenen Bild erkannt worden sein.
 Der Benutzer hat die Möglichkeit, das Bild mit den angefügten Informationen des erkannten Gesichtes auf der Datenbank zu speichern.
 
 # 6. Extension Points 
-tbd
+## 6.1 Function Points
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/label_image_fp.PNG)
