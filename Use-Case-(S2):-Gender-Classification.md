@@ -9,10 +9,10 @@ Zu einem erkannten Gesicht wird das Geschlecht erkannt.
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC2_genderclass.png)
 
 ### 2.1.1 Feature File
-
+na
 
 ### 2.1.2 Feature File Log
-
+na
 
 ## 2.2 Alternative Flows
 
@@ -30,3 +30,5 @@ Das Attribut wird auf der Datenbank gespeichert.
 
 
 # 6. Extension Points 
+## 6.1 Function Points
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/gender_classification_fp.PNG)
