@@ -32,4 +32,5 @@ Der User muss über die nötigen Berechtigungen verfügen um ein Image löschen 
 Das Image muss von der Datenbank gelöscht sein und auch auf dem Webinterface nicht mehr anzeigbar sein.
 
 # 6. Extension Points 
-na
+## 6.1 Function Points
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/delete_image_fp.PNG)
