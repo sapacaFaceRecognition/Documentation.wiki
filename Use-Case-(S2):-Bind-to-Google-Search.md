@@ -30,3 +30,5 @@ Für die Ausführung des Use Cases wird vorausgesetzt, dass Google erreichbar is
 Nach der erfolgreichen Suche sollen kann ein gefundenes Bild auf Google ausgewählt werden und in der Datenbank der Anwendung abgespeichert.
 
 # 6. Extension Points 
+## 6.1 Function points
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/bind_to_google_search_fp.PNG)
