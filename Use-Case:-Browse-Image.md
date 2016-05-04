@@ -35,4 +35,5 @@ In der Datenbank muss mindestens ein oder mehr erkannte Gesichter gespeichert se
 Nach dem erfolgreichen Laden der Bilder aus der Datenbank kann der User sich alle erkannten Gesichter ansehen.
 
 # 6. Extension Points 
-na
+## 6.1 Function Points
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/browse_image_fp.PNG)
