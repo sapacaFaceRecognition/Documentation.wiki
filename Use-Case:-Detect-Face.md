@@ -29,4 +29,5 @@ Der Benutzer muss angemeldet sein, um die “Detect-Face”-Funktion nutzen zu k
 Der Benutzer hat die Möglichkeit, das Bild des erkannten Gesichtes auf der Datenbank zu speichern.
 
 # 6. Extension Points 
-na
+## 6.1 Function Points
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/detect_face_fp.PNG)
