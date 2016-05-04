@@ -29,4 +29,5 @@ Der Benutzer muss angemeldet sein, um ein Image hochladen zu können.
 Bei einem erfolgreichem Upload des Images ist anschließend das Image auf der Datenbank gespeichert.
 
 # 6. Extension Points 
-na
+## 6.1 Functions Points
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/upload_image_fp.PNG)
