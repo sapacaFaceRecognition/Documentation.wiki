@@ -15,6 +15,8 @@ Voraussetzungen:
 
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/1ce75432d0ecfa1c464d77039887c1e57327ff55/Installation/mysql_createtableWithColors.PNG)
 
+- Apache und mysql in XAMPP starten
+
 ## Download der aktuellen Version
 - Unter [https://github.com/sapacaFaceRecognition/FaceRecognition/releases](https://github.com/sapacaFaceRecognition/FaceRecognition/releases) die aktuellste Version downloaden.
 
