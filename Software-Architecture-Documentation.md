@@ -43,16 +43,17 @@ Das folgende Bild zeigt das UML Diagramm mit dem MVC-Modell.
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20DiagrammAufgeteilt.png
 ## 5.2 Architectually Significant Design Packages
 Das Spring Framework verwendet die sogenannte Dependency Injection - dabei werden die Abhängigkeiten eines Objekts erst zur Laufzeit hin reglementiert. Aus eben diesem Grund werden auch keine Abhängigkeiten in unseren Klassendiagrammen angezeigt.
-### 5.2.0 Complete 
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/ClassDiagramAufgeteilt.PNG)
-### 5.2.1 Model
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png)
-https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model.png
-### 5.2.2 View
+### 5.2.1 Complete 
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/diagramNew.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/diagramNew.png
+### 5.2.2 Model
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model_new.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Model_new.png
+### 5.2.3 View
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/view.png)
-### 5.2.3 Controller
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png)
-https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller.png
+### 5.2.4 Controller
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller_new.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Controller_new.png
 
 # 6. Process View
 
