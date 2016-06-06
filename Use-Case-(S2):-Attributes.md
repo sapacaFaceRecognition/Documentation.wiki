@@ -1,15 +1,15 @@
-# 1. Use Case: Bind to Google Search
+# 1. Use Case: Attributes
 ## 1.1 Brief Description
-Erkannte Gesichter werden für eine Google Bildsuche verwendet. Das erkannte Gesicht wird für eine Google Bildersuche verwendet, die Ergebnisse werden in einer neuen Seite angezeigt.
+Nach dem ein Gesicht auf einem Bild erkannt wurde ist es dem User möglich, sich von einem Algorithmus Geschlecht, Alter und ethnische Herkunft bestimmen zu lassen, sowie die Wahrscheinlichkeit mit der die Aussage zutrifft.
 
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Label.png)
 
-Google Search Ergebnis Anzeige
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Google%20Search.png)
+Attributes Anzeige:
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Mockup/Pictures/Attributes.png)
 
 # 2. Flow of Events
 ## 2.1 Basic Flow
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_bindtogooglesearch.png)
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_attributes.png)
 
 Zunächst wird bei einem erkannten Gesicht durch den User auf den Button "Google Search" geklickt, es wird daraufhin eine Verbindung zu Google hergestellt und übermittelt das Bild des erkannten Gesichts. Es wird eine neue Google Bildersuche mit dem Bild gestartet. Die Ergebnisse werden dem User in Form einer neuen Seite dargestellt.
 ### 2.1.1 Feature File
