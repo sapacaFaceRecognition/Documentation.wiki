@@ -23,7 +23,6 @@ na
 # 4. Preconditions
 ## 4.1 Gesichtserkennug
 Um Attributes ausführen zu können, muss ein Gesicht erkannt werden.
-## 4.2 
 
 # 5. Postconditions
 ## 5.1 Speichern der Daten
