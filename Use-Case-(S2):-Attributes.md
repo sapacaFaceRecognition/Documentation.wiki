@@ -11,7 +11,7 @@ Attributes Anzeige:
 ## 2.1 Basic Flow
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Use%20Cases/UC_attributes.png)
 
-Zunächst wird bei einem erkannten Gesicht durch den User auf den Button "Google Search" geklickt, es wird daraufhin eine Verbindung zu Google hergestellt und übermittelt das Bild des erkannten Gesichts. Es wird eine neue Google Bildersuche mit dem Bild gestartet. Die Ergebnisse werden dem User in Form einer neuen Seite dargestellt.
+Nachdem erkennen eines Gesichtes kann der User durch klicken auf den Button "Attributes" sich von einem Alorithmus das Geschlecht, das Alter und die ethnische Herkunft anzeigen lassen, jeweils mit einer Irrtumswahrscheinlichkeit bzw beim Alter mit einer Reichweite des Alters.
 ### 2.1.1 Feature File
 
 ### 2.1.2 Feature File Log
@@ -21,13 +21,13 @@ Zunächst wird bei einem erkannten Gesicht durch den User auf den Button "Google
 # 3. Special Requirements
 na
 # 4. Preconditions
-## 4.1 Google
-Für die Ausführung des Use Cases wird vorausgesetzt, dass Google erreichbar ist.
+## 4.1 Gesichtserkennug
+Um Attributes ausführen zu können, muss ein Gesicht erkannt werden.
 ## 4.2 
 
 # 5. Postconditions
-## 5.1 Speichern der gefundenen Bilder
-Nach der erfolgreichen Suche sollen kann ein gefundenes Bild auf Google ausgewählt werden und in der Datenbank der Anwendung abgespeichert.
+## 5.1 Speichern der Daten
+Nachdem die Daten berechnet wurden, müssen die Daten noch in der Datenbank gespeichert werden um diese im [Statistics](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Statistics) anzeigen zu können.
 
 # 6. Extension Points 
 ## 6.1 Function points
