@@ -108,9 +108,9 @@ Die Anwendung bezieht sich auf keine konkrete Zielgruppe.
 
 ## 2.3 Assumptions and Dependencies
 + **Versionskontrolle:** [GitHub](https://github.com/sapacaFaceRecognition)
-+ **Entwicklungsumgebung:** Eclipse
-+ **Programmiersprachen:** Java (1.8)/C++
-+ **Weitere Programmierbibliotheken:** OpenCV/JavaCV
++ **Entwicklungsumgebung:** Eclipse, IntelliJ, CLion (C++)
++ **Programmiersprachen:** Java (1.8), C++, Python
++ **Weitere Programmierbibliotheken:** OpenCV/JavaCV, Theano
 + **Datenbank:** MySQL 
 + **Testing:** Selenium/Gherkin, JUnit
 + **Build:** Gradle
