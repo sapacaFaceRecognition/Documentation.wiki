@@ -62,7 +62,8 @@ https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Cla
 n/a
 
 # 7. Deployment View
-Unser Model, unsere View sowie auch unser Controller laufen auf unserem Server, wie man im Abschnitt 5.2.0 sehen kann. Mehr als diese Klassen und HTML-Dateien werden für das starten unserer Anwendung nicht benötigt.
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Deployment%20View/DeploymentView.png)
+https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Deployment%20View/DeploymentView.png
 # 8. Implementation View
 n/a
 # 9. Data View
