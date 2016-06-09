@@ -33,6 +33,7 @@ Das Image muss von der Datenbank gelöscht sein und auch auf dem Webinterface ni
 
 # 6. Extension Points 
 ## 6.1 Function Points
+**FP: 13,26**
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/delete_image_fp.PNG)
 
 | Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
