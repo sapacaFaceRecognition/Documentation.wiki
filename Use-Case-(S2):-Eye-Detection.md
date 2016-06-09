@@ -27,6 +27,7 @@ Nach dem die Augen erkannt und markiert wurden, wird das Bild in die Datenbank g
 
 # 6. Extension Points
 ## 6.1 Function Points
+**FP: 13,26**
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/eye_detection_fp.PNG)
 
 | Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
