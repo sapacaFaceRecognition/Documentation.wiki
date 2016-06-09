@@ -31,3 +31,11 @@ Der Benutzer hat die Möglichkeit, das Bild des erkannten Gesichtes auf der Date
 # 6. Extension Points 
 ## 6.1 Function Points
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/detect_face_fp.PNG)
+
+| Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
+|---|---|---|---|
+| EI Upload Image  | 1  | 1  |  Simple |
+| EI Verfiy Face  | 1  | 1  | Simple  |
+| EI Select Image | 2 | 1 | Simple |
+| ILF | 2 | 1 | Simple |
+| EO Confrim Message | 1 | 1 | Simple |
