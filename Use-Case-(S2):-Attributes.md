@@ -31,3 +31,9 @@ Nachdem die Daten berechnet wurden, müssen die Daten noch in der Datenbank gesp
 # 6. Extension Points 
 ## 6.1 Function points
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/bind_to_google_search_fp.PNG)
+
+| Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
+|---|---|---|---|
+|  EI Button | 1  | 1  |  Simple |
+| ILF  |  6 |  3 | Average  |
+| EO Message Result | 1 | 1 | Simple |
