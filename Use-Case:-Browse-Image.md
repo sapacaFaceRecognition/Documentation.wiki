@@ -36,6 +36,7 @@ Nach dem erfolgreichen Laden der Bilder aus der Datenbank kann der User sich all
 
 # 6. Extension Points 
 ## 6.1 Function Points
+**FP: 17,94**
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/browse_image_fp.PNG)
 
 | Transaction  | DET´s  | FTR´s/RET`S  | Complexity  |
