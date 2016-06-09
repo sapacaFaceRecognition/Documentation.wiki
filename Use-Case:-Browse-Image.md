@@ -40,8 +40,8 @@ Nach dem erfolgreichen Laden der Bilder aus der Datenbank kann der User sich all
 
 | Transaction  | DET´s  | FTR´s/RET`S  | Complexity  |
 |---|---|---|---|
-| EI Auf ein Bild klicken  | 1  | 1  | low  |
-| EI Pfeile links rechts  | 2  |  1 | Low  |
-| EI Größer Ansicht wieder verkleineren | 1  | 1  |  Low |
-| ILF | 1 | 1 | Low |
-| EO Error falls Bilder nicht geladen werden konten | 1 | 1 | Low | 
+| EI Auf ein Bild klicken  | 1  | 1  | Simple  |
+| EI Pfeile links rechts  | 2  |  1 | Simple  |
+| EI Größer Ansicht wieder verkleineren | 1  | 1  |  Simple |
+| ILF | 1 | 1 | Simple |
+| EO Error falls Bilder nicht geladen werden konten | 1 | 1 | Simple | 
