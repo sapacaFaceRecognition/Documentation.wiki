@@ -33,3 +33,10 @@ Der Benutzer hat die Möglichkeit, das Bild mit den angefügten Informationen de
 # 6. Extension Points 
 ## 6.1 Function Points
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/label_image_fp.PNG)
+
+| Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
+|---|---|---|---|
+| EI Label Image  | 6  |  1 |  Simple |
+| EI Buttons  |  6 | 2  | Average  |
+| EO Error Message | 1 | 1 | Simple |
+| ILF | 2 | 2 | Simple |
