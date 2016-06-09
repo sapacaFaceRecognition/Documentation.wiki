@@ -32,6 +32,7 @@ Der Benutzer hat die Möglichkeit, das Bild mit den angefügten Informationen de
 
 # 6. Extension Points 
 ## 6.1 Function Points
+**FP: 51,48**
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/label_image_fp.PNG)
 
 | Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
