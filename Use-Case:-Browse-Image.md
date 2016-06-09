@@ -37,3 +37,11 @@ Nach dem erfolgreichen Laden der Bilder aus der Datenbank kann der User sich all
 # 6. Extension Points 
 ## 6.1 Function Points
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/browse_image_fp.PNG)
+
+| Transaction  | DET´s  | FTR´s/RET`S  | Complexity  |
+|---|---|---|---|
+| EI Auf ein Bild klicken  | 1  | 1  | low  |
+| EI Pfeile links rechts  | 2  |  1 | Low  |
+| EI Größer Ansicht wieder verkleineren | 1  | 1  |  Low |
+| ILF | 1 | 1 | Low |
+| EO Error falls Bilder nicht geladen werden konten | 1 | 1 | Low | 
