@@ -31,3 +31,9 @@ Bei einem erfolgreichem Upload des Images ist anschließend das Image auf der Da
 # 6. Extension Points 
 ## 6.1 Functions Points
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/upload_image_fp.PNG)
+
+| Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
+|---|---|---|---|
+|  EI Upload Button |  1 |  1 | Simple  |
+| EI Select Image  | 1  | 1  | Simple  |
+| EO Confrim Message | 1 | 1 | Simple |
