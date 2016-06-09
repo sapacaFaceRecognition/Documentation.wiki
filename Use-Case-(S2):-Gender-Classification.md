@@ -32,3 +32,9 @@ Das Attribut wird auf der Datenbank gespeichert.
 # 6. Extension Points 
 ## 6.1 Function Points
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/FP%20UC/gender_classification_fp.PNG)
+
+| Transaction  | DET´s  | FTR´s/RET´s  | Complexity  |
+|---|---|---|---|
+|  EI Gender Button |  1 | 1  | Simple  |
+|  EI Gender Confirmation | 1  | 1  | Simple  |
+| ILF | 2 | 1 | Simple |
