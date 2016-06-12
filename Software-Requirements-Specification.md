@@ -98,7 +98,7 @@ Die folgende Abbildung zeigt das Overall Use Case Diagramm.
 - [Use Case Delete Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Delete-Image)
 
 ### 2.3.2 Product Functions Semester 4
-- [Use Case Gender Classification](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Gender-Classification)
+- [Use Case Attributes](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Attributes)
 - [Use Case Bind to Google Search](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Bind-to-Google-Search)
 - [Use Case Eye Detection](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Eye-Detection)
 - [Use Case Statistics](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Statistics) 
@@ -108,8 +108,8 @@ Die Anwendung bezieht sich auf keine konkrete Zielgruppe.
 
 ## 2.3 Assumptions and Dependencies
 + **Versionskontrolle:** [GitHub](https://github.com/sapacaFaceRecognition)
-+ **Entwicklungsumgebung:** Eclipse, IntelliJ, CLion (C++)
-+ **Programmiersprachen:** Java (1.8), C++, Python
++ **Entwicklungsumgebung:** Eclipse, IntelliJ, Visual Studio
++ **Programmiersprachen:** Java (1.8), C++, Python, HTML/JS/CSS (Webinterface)
 + **Weitere Programmierbibliotheken:** OpenCV/JavaCV, Theano
 + **Datenbank:** MySQL 
 + **Testing:** Selenium/Gherkin, JUnit
@@ -144,13 +144,16 @@ Alle erkannten Gesichter müssen über eine Funktion angezeigt werden.
 ### 3.1.7 Delete image(s)
 Alle gespeicherten Gesichter sollen vom Benutzer Admin gelöscht werden können.
 [Use Case: Delete Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Delete-Image)
-### 3.1.8 Label image(s) with hashtags
-### 3.1.9 Recognize Face
-### 3.1.10 Verify (recognised) person on image
-### 3.1.11 Calculate probability of accuracy
-### 3.1.12 Save manipulated image
-### 3.1.13 Administrate database
-### 3.1.14 Configure Settings
+### 3.1.8
+Zu einem Gesicht werden Age, Age range, Gender, Gender confidence, race, race confidence angezeigt.
+[Use Case: Attributes](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Attributes)
+### 3.1.9
+Augen werden in einem Bild erkannt.
+![Use Case: Eye Detection](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Eye-Detection)
+### 3.1.10
+Es sollen Statistiken zu den gemachten Berechnungen angezeigt werden.
+[Use Case: Statistics](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Statistics)
+
 
 ## 3.2 Usability
 ## 3.2.1 Training Time
@@ -160,7 +163,7 @@ Durch die intuitive Bedienung der Anwendung wird keine Training Time benötigt, 
 Zum Bedienen der Anwendung wird ein Computer mit einer stabilen Internetverbindung benötigt.
 
 ## 3.2.3 Software Requirements
-Es wird ein moderner Browser (z.B. Google Chrome, Mozilla Firefox) und eine aktuelle Version eines Betriebssystems (z.B. Windows oder Mac OS) benötigt. Des Weiteren wird die aktuellste Java Version benötigt.
+Es wird ein moderner Browser (z.B. Google Chrome, Mozilla Firefox) und eine aktuelle Version eines Betriebssystems (z.B. Windows oder Mac OS) benötigt. Des Weiteren wird die aktuellste Java Version benötigt und XAMMP.
 
 ## 3.3 Performance
 ### 3.3.1 Response Time
