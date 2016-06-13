@@ -144,13 +144,13 @@ Alle erkannten Gesichter müssen über eine Funktion angezeigt werden.
 ### 3.1.7 Delete image(s)
 Alle gespeicherten Gesichter sollen vom Benutzer Admin gelöscht werden können.
 [Use Case: Delete Image](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case:-Delete-Image)
-### 3.1.8
+### 3.1.8 Attributes
 Zu einem Gesicht werden Age, Age range, Gender, Gender confidence, race, race confidence angezeigt.
 [Use Case: Attributes](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Attributes)
-### 3.1.9
+### 3.1.9 Eye Detection
 Augen werden in einem Bild erkannt.
 ![Use Case: Eye Detection](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Eye-Detection)
-### 3.1.10
+### 3.1.10 Statistics
 Es sollen Statistiken zu den gemachten Berechnungen angezeigt werden.
 [Use Case: Statistics](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Statistics)
 
