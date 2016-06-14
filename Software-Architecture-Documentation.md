@@ -67,7 +67,7 @@ https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Dep
 # 8. Implementation View
 n/a
 # 9. Data View
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Data%20View.png)
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Database/database%20uml.png)
 
 # 10. Pattern
 We used the factory pattern to reduce our dependencies in our project. Check this [Blog post](https://sapacablog.wordpress.com/2016/05/06/design-pattern/).
