@@ -16,6 +16,7 @@ In dem Use Case "Browse Image" kann der User die bereits gespeicherten Bilder be
 
 ### 2.1.1 Feature File
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/BrowseImage.png)
+
 [Feature File](https://github.com/sapacaFaceRecognition/FaceRecognition/blob/selenium/complete/src/main/java/Feature/BrowseImages.feature)
 
 ### 2.1.2 Feature File Log
