@@ -171,23 +171,21 @@ Die Response Time hängt zum einen von der Prozessorleistung des Benutzers ab un
 ### 3.3.2 Throughput
 NA
 ### 3.3.3 Capacity
-TBD
+Die Applikation muss eine gleichzeitige Benutzung von mindestens 10 Usern ohne Einschränkungen der Funktionen und nicht funktionalen Anforderungen unterstützen.
 ### 3.3.4 Degradation mode
 NA
 ### 3.3.5 Resource utilization
-TBD
+NA
 ## 3.4 Supportability
-TBD
+NA
 ## 3.5 Reliability 
-TBD
+NA
 ### 3.5.1 Availability
-TBD
+Das System muss eine 90%ige Erreichbarkeit aufweisen
 ### 3.5.2 Mean Time Between Failures
 ### 3.5.3 Mean Time To Repair 
 NA
 ### 3.5.4 Accuracy 
-TBD
-### 3.5.5 Bugs or Defect Rate
 TBD
 ## 3.6 Design Constraints
 ### 3.6.1 MVC Pattern
