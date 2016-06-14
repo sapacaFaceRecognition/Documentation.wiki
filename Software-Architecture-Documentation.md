@@ -70,8 +70,6 @@ n/a
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Database/database%20uml.png)
 
 # 10. Pattern
-We used the factory pattern to reduce our dependencies in our project. Check this [Blog post](https://sapacablog.wordpress.com/2016/05/06/design-pattern/).
-Class Diagram before implementation
-![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/ClassCiagramm_new.png)
-Class diagram after implementation
+Es wurde das Factory Pattern im Projekt verwendet. Die genaue Erläuterung ist im Blogeintrag zu finden. [Blog post](https://sapacablog.wordpress.com/2016/05/06/design-pattern/).
+Der markierte Bereich, wo das Factory Pattern angewandt wurde. Dadurch konnten Abhängigkeiten verringert und die Flexibilität gesteigert werden.
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/ClassDiagramm_new_withpattern.png)
