@@ -12,7 +12,8 @@ In dem Use Case "Delete Image" löscht der User (Rolle Admin) ein Image aus der 
 
 ### 2.1.1 Feature File
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/DeleteImage.png)
-[https://github.com/sapacaFaceRecognition/FaceRecognition/blob/selenium/complete/src/main/java/Feature/DeleteImage.feature](Feature File)
+
+[Feature File](https://github.com/sapacaFaceRecognition/FaceRecognition/blob/selenium/complete/src/main/java/Feature/DeleteImage.feature)
 ### 2.1.2 Feature File Log
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/DeleteImageLog.png)
 ## 2.2 Alternative Flows
