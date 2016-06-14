@@ -11,6 +11,8 @@ Beim Use Case "Label Image" werden mit Hilfe der User Eingabe Gesichter gelabelt
 
 ### 2.1.1 Feature File
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/LabelImage.png)
+
+[Feature File](https://github.com/sapacaFaceRecognition/FaceRecognition/blob/selenium/complete/src/main/java/Feature/LabelImage.feature)
 ### 2.1.2 Feature File Log
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/features/LabelImageLog.png)
 ## 2.2 Alternative Flows
