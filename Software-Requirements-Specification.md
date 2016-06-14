@@ -100,7 +100,7 @@ Die folgende Abbildung zeigt das Overall Use Case Diagramm.
 ### 2.3.2 Product Functions Semester 4
 - [Use Case Attributes](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Attributes)
 - [Use Case Bind to Google Search](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Bind-to-Google-Search)
-- [Use Case Attributes](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Attributes)
+- [Use Case Gender Classification](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-%28S2%29:-Gender-Classification)
 - [Use Case Statistics](https://github.com/sapacaFaceRecognition/Documentation/wiki/Use-Case-(S2):-Statistics) 
 
 ## 2.4 User Characteristics
