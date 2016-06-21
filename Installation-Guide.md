@@ -14,12 +14,25 @@ Download the latest .jar-file [here](https://github.com/sapacaFaceRecognition/Fa
 
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/1ce75432d0ecfa1c464d77039887c1e57327ff55/Installation/mysql_createtableWithColors.PNG)
 
-## 3. Change user configuration
+## 3. Check User configuration
+- open `http://localhost/phpmyadmin` (alternative: Click on the "Admin"-Button (phpmyadmin) in XAMPP-Control Panel, see picture below)
+
+- Click on the "Benutzerkonten"-Tab
+- Check if there's a user with:
+  - Benutzername: root
+  - Hostname: localhost
+  - Password: Nein
+  - Globale Rechte: ALL PRIVILEGES
+In the following screen the last tab shows the user described below.
+![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/6b2c7db04007f5a87e2efad1041e300e8fb608e8/Database/userconfig.PNG)
+
+- Click on the "New" Button if this user does not appear to you and create a new user with the described information above.
 
 ## 4. Start Apache and MySQL
+- In XAMPP click Start Apache and MySQL
 
 ## 5. Execute the jar file
 - Open the console/terminal
 - navigate to the path where the downloaded .jar file is located
 - execute `java -jar sapaca-0.1.0.jar`
-- open `http://localhost/home.html` (if you are using custom port settings open `http://localhost:YOURPORTHERE/home.html`
+- open `http://localhost:8080/home.html` (if you are using custom port settings open `http://localhost:YOURPORTHERE/home.html` or try `http://localhost/home.html`
