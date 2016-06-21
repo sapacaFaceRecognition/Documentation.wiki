@@ -1,29 +1,25 @@
-Im Folgenden werden die einzelnen Schritte, die zur Installation notwendig sind, beschrieben.
+## 0. Prerequisites
+- **Java**: Java 8 JRE is required
+- **XAMPP**: XAMPP is required if you are running on Win/MacOS. If running on Linux please set up your own MySQL database on port 3306 and continue with the following steps.
 
-Voraussetzungen:
+## 1. Get the jar
+Download the latest .jar-file [here](https://github.com/sapacaFaceRecognition/FaceRecognition/releases)
 
-- Java
-- XAMPP (mysql muss auf Standardport 3306 laufen)
-
-## Anlegen einer neuen Datenbank in mysql
-
-- http://localhost/phpmyadmin öffnen oder im XAMPP Control Panel auf "Admin" (phpmyadmin) klicken (s. Bild)
+## 2. Create a new MySQL database
+- open `http://localhost/phpmyadmin` (alternative: Click on the "Admin"-Button (phpmyadmin) in XAMPP-Control Panel, see picture below)
 
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/733e8f3755857bcd14d92c6b0117c435547bff37/Installation/mysql_xampp.PNG)
 
-- Es muss eine neue Datenbank namens "sapaca" angelegt werden, indem auf "Neu" in der Navigation klickt
+- create a new database named "sapaca" by clicking on the "new"-Button on the left navigation
 
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/1ce75432d0ecfa1c464d77039887c1e57327ff55/Installation/mysql_createtableWithColors.PNG)
 
-- Apache und mysql in XAMPP starten
+## 3. Change user configuration
 
-## Download der aktuellen Version
-- Unter [https://github.com/sapacaFaceRecognition/FaceRecognition/releases](https://github.com/sapacaFaceRecognition/FaceRecognition/releases) die aktuellste Version downloaden.
+## 4. Start Apache and MySQL
 
-## Ausführen des .jar-Files
-- Konsole/Terminal öffnen
-- Navigiere zum Pfad des gedownloadeten .jar Files
-- Führe `java -jar sapaca-0.1.0.jar` aus
-- `http://localhost/home.html` öffnen
-
-
+## 5. Execute the jar file
+- Open the console/terminal
+- navigate to the path where the downloaded .jar file is located
+- execute `java -jar sapaca-0.1.0.jar`
+- open `http://localhost/home.html` (if you are using custom port settings open `http://localhost:YOURPORTHERE/home.html`
