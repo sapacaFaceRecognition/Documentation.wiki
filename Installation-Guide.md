@@ -37,3 +37,6 @@ In the following screen the last tab shows the user described above.
 - navigate to the path where the downloaded .jar file is located
 - execute `java -jar sapaca-0.1.0.jar`
 - open `http://localhost:8080/home.html` (if you are using custom port settings open `http://localhost:YOURPORTHERE/home.html` or try `http://localhost/home.html`
+
+## 6. Problems?
+Please contact [caroem](https://github.com/caroem)
