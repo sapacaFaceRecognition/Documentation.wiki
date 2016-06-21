@@ -23,7 +23,8 @@ Download the latest .jar-file [here](https://github.com/sapacaFaceRecognition/Fa
   - Hostname: localhost
   - Password: Nein
   - Globale Rechte: ALL PRIVILEGES
-In the following screen the last tab shows the user described below.
+
+In the following screen the last tab shows the user described above.
 ![](https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/6b2c7db04007f5a87e2efad1041e300e8fb608e8/Database/userconfig.PNG)
 
 - Click on the "New" Button if this user does not appear to you and create a new user with the described information above.
