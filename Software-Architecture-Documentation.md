@@ -41,8 +41,6 @@ Ziel des MVC-Entwurfmodells ist es, die Darstellung, Eingaben und Datenverarbeit
 Das folgende Bild zeigt das UML Diagramm mit dem MVC-Modell.
 ![](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/images/mvc.png)
 https://raw.githubusercontent.com/sapacaFaceRecognition/Documentation/master/Class%20Diagramm/Class%20DiagrammAufgeteilt.png
-## 5.2 Teilprojekt
-Aus technischer Notwendigkeit heraus wurde das Projekt um ein separates, nicht im eigentlichen Projekt integriertes, Teilprojekt erweitert. Dieses Teilprojekt wird vom eigentlichen Projekt über eine Web-API angesprochen, wodurch auch Daten ausgetauscht werden. 7. Deployment View zeigt den Zusammenhang zwischen den beiden Projekten.
 ## 5.2 Architectually Significant Design Packages
 Das Spring Framework verwendet die sogenannte Dependency Injection - dabei werden die Abhängigkeiten eines Objekts erst zur Laufzeit hin reglementiert. Aus eben diesem Grund werden auch keine Abhängigkeiten in unseren Klassendiagramm I angezeigt. 
 ### 5.2.1 Complete 
